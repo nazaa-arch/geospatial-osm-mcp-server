@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geospatial-osm-mcp-server"
+version = "0.1.0"
+description = "Lightweight Geospatial & OpenStreetMap MCP Server (Python zero-dependency core + TypeScript MCP bridge)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Muhammad Naza Firmansyah" }
+]
+keywords = ["mcp", "geospatial", "openstreetmap", "nominatim", "haversine", "gis", "geojson"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.scripts]
+geo-osm-mcp = "geo_osm_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["geo_osm_mcp*"]
